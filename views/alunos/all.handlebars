@@ -1,0 +1,11 @@
+<h1>Lista de Alunos</h1>
+
+<ul>
+  {{#each alunos}}
+    <li>
+      {{this.nome}}
+      <a href="/alunos/edit/{{this._id}}">Editar</a>
+      <a href="/alunos/delete/{{this._id}}">Excluir</a>
+    </li>
+  {{/each}}
+</ul>
