@@ -1,0 +1,26 @@
+<h1>Edição de Aluno</h1>
+
+<form action="/alunos/edit/{{aluno.id}}" method="POST">
+
+  <div class="form-control">
+    <label>Nome:</label>
+    <input type="text" name="nome" value="{{aluno.nome}}" required>
+  </div>
+
+  <div class="form-control">
+    <label>Idade:</label>
+    <input type="number" name="idade" value="{{aluno.idade}}" required>
+  </div>
+
+  <div class="form-control">
+    <label>RA:</label>
+    <input type="text" name="ra" value="{{aluno.ra}}" required>
+  </div>
+
+  <div class="form-control">
+    <label>CPF:</label>
+    <input type="text" name="cpf" value="{{aluno.cpf}}" required>
+  </div>
+
+  <button type="submit">Editar</button>
+</form>

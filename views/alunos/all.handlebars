@@ -1,0 +1,14 @@
+<h1>Lista de Alunos</h1>
+
+<ul>
+  {{#each alunos}}
+    <li>
+      {{this.nome}}
+      <a href="/alunos/edit/{{this.id}}">Editar</a>
+
+      <form action="/alunos/delete/{{this.id}}" method="POST" style="display:inline;">
+        <button type="submit">Excluir</button>
+      </form>
+    </li>
+  {{/each}}
+</ul>
